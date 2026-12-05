@@ -12,7 +12,7 @@ I want our ability to verify discoveries to keep pace with our ability to make t
 
 Imagine tracking what our best AI systems have discovered and how much of it people understand well enough to explain, even with AI's help. These are the AI frontier and the human frontier. The gap stays constant if the two frontiers advance at the same pace. If AI keeps making discoveries faster than we can understand them, the gap widens. We could get much better at explaining AI's work and still find ourselves with more results we can't explain. In practice, we don't know how fast discoveries will come or how long it will take to understand them.
 
-<figure style="margin: 2rem auto; width: 100%; max-width: 1120px;">
+<figure style="margin: 2rem auto; width: 100%; max-width: 900px;">
   <img src="/draft-assets/6f6bdfb4-6823-4fbd-ad68-8a7c12e24797/discovery-growth.png" alt="The AI and human frontiers under a constant gap and a widening gap" width="1728" height="759" loading="lazy" style="display: block; width: 100%; height: auto;" />
   <figcaption style="margin: 0.75rem auto 0; max-width: 85ch; font-size: 0.875rem; line-height: 1.5; text-align: center;">Figure 1. The shaded band marks the gap between discovery and understanding over time.</figcaption>
 </figure>
@@ -53,7 +53,7 @@ If we can build a simulation or controlled environment that reproduces the condi
 
 I want us to put human effort into verification procedures we can understand and audit. The work of finding a result can stay at the AI frontier. The procedure belongs within the human frontier, where we can explain what it checks and what a pass means. If the evidence passes that check, we can use the result before we can explain how the AI arrived at it.
 
-<figure style="margin: 2rem auto; width: 100%; max-width: 700px;">
+<figure style="margin: 2rem auto; width: 100%; max-width: 560px;">
   <img src="/draft-assets/6f6bdfb4-6823-4fbd-ad68-8a7c12e24797/frontiers.png" alt="Claim and evidence pass from the AI frontier to a verification procedure within the human frontier" width="1188" height="1188" loading="lazy" style="display: block; width: 100%; height: auto;" />
   <figcaption style="margin: 0.75rem auto 0; max-width: 85ch; font-size: 0.875rem; line-height: 1.5; text-align: center;">Figure 2. A result from the AI frontier becomes usable after it passes a check within the human frontier.</figcaption>
 </figure>

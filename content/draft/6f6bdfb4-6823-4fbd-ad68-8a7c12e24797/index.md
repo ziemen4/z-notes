@@ -67,8 +67,3 @@ I want us to use discoveries sooner because people could benefit from them now. 
 Sometimes the question is about the model that produced a result. Say an AI makes a recommendation people disagree about on grounds of fairness. It would help to know whether it came from the same model that was tested on comparable cases across groups.
 
 A [proof of inference](https://ziemann.me/ai-crypto/) can show that a reported output matches what the committed weights and inputs yield under a specified inference procedure. A [proof of the benchmark run](https://arxiv.org/abs/2402.02675) can tie those weights to a score under a stated test protocol. That connects a particular output to evidence about how the model behaved in those tests, while leaving people to decide whether the test captures the kind of fairness they care about.
-
-<figure style="margin: 2rem auto; width: 100%; max-width: 1120px;">
-  <img src="/draft-assets/6f6bdfb4-6823-4fbd-ad68-8a7c12e24797/verification-paths.png" alt="The evidence for checking model inference and for checking the theorem" width="1728" height="624" loading="lazy" style="display: block; width: 100%; height: auto;" />
-  <figcaption style="margin: 0.75rem auto 0; max-width: 85ch; font-size: 0.875rem; line-height: 1.5; text-align: center;">Figure 3. Checking inference ties the output to a model. If the output is a Lean proof, checking the derivation establishes which theorem follows from the agreed axioms.</figcaption>
-</figure>

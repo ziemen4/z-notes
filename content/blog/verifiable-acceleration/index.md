@@ -1,6 +1,6 @@
 ---
 title: "Verifiable acceleration"
-date: "2026-12-05"
+date: "2026-12-10"
 description: "Our ability to verify discoveries should keep pace with our ability to make them."
 ---
 
